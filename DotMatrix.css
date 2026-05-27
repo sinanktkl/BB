@@ -1,0 +1,13 @@
+.dot-matrix-container {
+  width: 100%;
+  height: 100vh;
+  background-color: #000; /* Deep Black */
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  position: relative;
+}
+
+canvas {
+  display: block;
+}
